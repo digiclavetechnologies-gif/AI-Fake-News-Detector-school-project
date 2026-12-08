@@ -1,0 +1,5 @@
+.copilot-azure/
+.venv/
+__pycache__/
+data/news.csv
+data/raw/*.csv
